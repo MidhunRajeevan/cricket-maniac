@@ -1,0 +1,1081 @@
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T07:38:02.215Z"}
+{"level":"info","message":"OTP for 9999999999: 424532","timestamp":"2026-03-27T07:38:02.222Z"}
+{"level":"info","message":"OTP for 9888888888: 790298","timestamp":"2026-03-27T07:38:08.308Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T07:38:40.317Z"}
+{"level":"info","message":"Member 8edd289e-3a37-4196-ac1f-5841d96e5e91 approved by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-27T07:38:40.329Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T07:44:51.073Z"}
+{"level":"info","message":"OTP for 9888888888: 319496","timestamp":"2026-03-27T07:44:51.080Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:07:24.188Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:07:42.653Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:07:55.816Z"}
+{"level":"info","message":"Member d1e7ddef-446a-4f57-9cf4-6377e654931e assigned as owner of team 14b163b4-48c2-4d35-b4f0-504fa304cc67 by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-27T08:07:55.823Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:08:10.950Z"}
+{"level":"info","message":"Auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212 created by admin d1e7ddef-446a-4f57-9cf4-6377e654931e with 1 players","timestamp":"2026-03-27T08:08:10.956Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:08:27.689Z"}
+{"level":"info","message":"Auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212 started by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-27T08:08:27.696Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:24:13.070Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:25:26.343Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:25:41.721Z"}
+{"level":"info","message":"Availability notification sent to 2 members for match: Alpha vs Beta Test Match","timestamp":"2026-03-27T08:25:41.946Z"}
+{"level":"info","message":"  → Notify: Midhun Rajeevan (9888888888) — please confirm availability for \"Alpha vs Beta Test Match\"","timestamp":"2026-03-27T08:25:41.946Z"}
+{"level":"info","message":"  → Notify: Cricket Maniac Admin (9999999999) — please confirm availability for \"Alpha vs Beta Test Match\"","timestamp":"2026-03-27T08:25:41.946Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:25:54.106Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:26:04.908Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:26:15.993Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:27:04.436Z"}
+{"level":"info","message":"Match 1b6b1857-6833-4d79-aad5-d66cb997f49d started by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-27T08:27:04.661Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-27T08:27:39.112Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T05:23:11.643Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T05:23:26.741Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T05:50:47.996Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T05:50:58.556Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T05:51:20.274Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T05:51:43.870Z"}
+{"level":"info","message":"Monthly dues created: 1 new, 1 skipped (March 2025)","timestamp":"2026-03-28T05:51:43.878Z"}
+{"level":"info","message":"Payment initiated for due db236aeb-c474-4509-a364-e32f2a84a3fe by member d1e7ddef-446a-4f57-9cf4-6377e654931e — order: mock_order_af8ad715-9044-4169-a6dd-d34544c31210","timestamp":"2026-03-28T05:51:58.918Z"}
+{"level":"error","message":"inconsistent types deduced for parameter $1","stack":"error: inconsistent types deduced for parameter $1\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.updatePaymentStatus (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/payments/payments.model.js:131:18)\n    at async Object.verifyDuePayment (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/payments/payments.service.js:135:19)\n    at async verifyPayment (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/payments/payments.controller.js:58:20)","timestamp":"2026-03-28T05:52:05.893Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T05:52:18.523Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T05:52:29.557Z"}
+{"level":"info","message":"Payment initiated for due db236aeb-c474-4509-a364-e32f2a84a3fe by member d1e7ddef-446a-4f57-9cf4-6377e654931e — order: mock_order_20155755-86e9-4ca0-a23c-17e70c6ee811","timestamp":"2026-03-28T05:52:29.564Z"}
+{"level":"info","message":"Payment b89f95f1-7fdd-4d32-b6a2-dbcb7b69788e verified and marked paid","timestamp":"2026-03-28T05:52:37.656Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T05:52:44.714Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T05:52:44.714Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T05:53:33.349Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:04:24.039Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:06:08.819Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:06:33.944Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:06:46.731Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:06:52.766Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:07:15.429Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:07:36.351Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:07:47.568Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:07:53.060Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:08:10.809Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:08:17.051Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:17:28.393Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:17:40.384Z"}
+{"level":"info","message":"Payment required for team Bangalore Warriors in tournament Cricket Maniac Premier League 2025","timestamp":"2026-03-28T06:17:56.538Z"}
+{"level":"info","message":"Payment required for team Chennai Champions in tournament Cricket Maniac Premier League 2025","timestamp":"2026-03-28T06:18:06.418Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:18:47.137Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:19:01.713Z"}
+{"level":"info","message":"Team Bangalore Warriors approved by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-28T06:19:01.991Z"}
+{"level":"info","message":"Team Chennai Champions approved by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-28T06:19:02.019Z"}
+{"level":"info","message":"Generated 1 fixtures for tournament 41698ae1-c847-4b48-96e7-5c401426402f","timestamp":"2026-03-28T06:19:08.840Z"}
+{"level":"info","message":"Generated 1 fixtures for tournament 41698ae1-c847-4b48-96e7-5c401426402f","timestamp":"2026-03-28T06:19:14.099Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:19:24.269Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:19:24.274Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:19:24.275Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:48:06.059Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:48:38.493Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:48:53.034Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:49:01.021Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:49:44.295Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:49:56.073Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:49:59.201Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:50:01.890Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:50:08.911Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-28T06:51:25.401Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:00.714Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.331Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.574Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.574Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.575Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.576Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.577Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.577Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.579Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:52:43.579Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:54:05.177Z"}
+{"level":"info","message":"Charity cause \"Support Flood Relief\" created — notifying 2 members","timestamp":"2026-03-28T06:54:05.417Z"}
+{"level":"info","message":"Contribution of 1000 initiated for cause Support Flood Relief by member d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-28T06:54:14.082Z"}
+{"level":"info","message":"Generic payment 98612958-4102-4231-a5a7-c9ae4f256fb2 verified and marked paid","timestamp":"2026-03-28T06:54:22.575Z"}
+{"level":"info","message":"Contribution of 1000 confirmed for cause acc2f094-f5ae-411d-a5f9-fb6fff88ef85","timestamp":"2026-03-28T06:54:22.577Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:54:36.461Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:54:36.461Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T06:54:36.462Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-28T07:19:38.787Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-28T07:44:28.983Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-28T08:15:34.687Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T09:01:33.495Z"}
+{"level":"info","message":"OTP for 8553379634: 908751","timestamp":"2026-03-28T09:01:33.503Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-28T09:02:18.685Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-29T06:46:07.578Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-29T07:07:54.833Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T07:55:50.743Z"}
+{"level":"info","message":"OTP for 8553379634: 823520","timestamp":"2026-03-29T07:55:50.750Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T07:56:08.334Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T07:56:40.695Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T07:57:01.482Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-29T13:59:43.994Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:04:48.072Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:40:34.719Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:44:11.839Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:46:51.281Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-29T14:51:41.109Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:12.844Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:13.223Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:13.223Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:13.224Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:13.225Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.018Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.019Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.020Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.021Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.022Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.025Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.027Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.030Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.030Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:56:59.031Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:57:31.441Z"}
+{"level":"info","message":"Member 1b728003-5338-438d-8ceb-ecc2edba578a approved by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91","timestamp":"2026-03-29T14:57:31.446Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:57:42.445Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:58:50.410Z"}
+{"level":"info","message":"Payment initiated for due 10ffc5d2-67fa-4e23-aa63-8b97a8289154 by member 8edd289e-3a37-4196-ac1f-5841d96e5e91 — order: order_SX5CPpqxkP36Tu","timestamp":"2026-03-29T14:59:20.164Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:59:36.486Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T14:59:55.217Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T15:00:14.079Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T15:09:18.068Z"}
+{"level":"info","message":"Socket connected: tb58c_WDnL31Yl7KAAAB (user: 8edd289e-3a37-4196-ac1f-5841d96e5e91)","timestamp":"2026-03-29T15:09:24.895Z"}
+{"level":"info","message":"Socket tb58c_WDnL31Yl7KAAAB joined match room: match:1b6b1857-6833-4d79-aad5-d66cb997f49d","timestamp":"2026-03-29T15:09:24.909Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T15:10:22.350Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T15:10:22.351Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T15:10:22.360Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-29T15:10:52.231Z"}
+{"level":"info","message":"Socket disconnected: tb58c_WDnL31Yl7KAAAB","timestamp":"2026-03-29T15:28:18.816Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:09:22.992Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:10:22.838Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"summary\"","stack":"error: invalid input syntax for type uuid: \"summary\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:73:18)\n    at async Object.getMatchSummary (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.service.js:240:17)\n    at async getMatchById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:37:19)","timestamp":"2026-03-30T04:10:22.843Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:10:40.624Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"available-members\"","stack":"error: invalid input syntax for type uuid: \"available-members\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:73:18)\n    at async Object.getMatchSummary (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.service.js:240:17)\n    at async getMatchById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:37:19)","timestamp":"2026-03-30T04:10:40.627Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:10:59.515Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:11:09.825Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"summary\"","stack":"error: invalid input syntax for type uuid: \"summary\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/charity/charity.model.js:44:18)\n    at async getCauseById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/charity/charity.controller.js:24:19)","timestamp":"2026-03-30T04:11:09.834Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:11:24.637Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:21:10.369Z"}
+{"level":"info","message":"OTP for 7012217435: 526426","timestamp":"2026-03-30T04:21:10.376Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:21:18.876Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:21:18.880Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:21:18.881Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:21:18.882Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:21:18.883Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:21:37.103Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:22:31.932Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:25.383Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.324Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.324Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.326Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.327Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.327Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.329Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.331Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.333Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.333Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:23:38.335Z"}
+{"level":"info","message":"Member 9be91098-91a5-4492-869b-7b626b6a7d23 approved by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91","timestamp":"2026-03-30T04:23:47.865Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:24:41.933Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:28:35.405Z"}
+{"level":"info","message":"OTP for 9111111111: 292554","timestamp":"2026-03-30T04:28:35.411Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:28:51.526Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:29:44.591Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.565Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.565Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.566Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.566Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.568Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.568Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.571Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.571Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.572Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:00.573Z"}
+{"level":"info","message":"Member 82c87689-61de-46bd-aeae-3e567a3b9c2b approved by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91","timestamp":"2026-03-30T04:30:07.383Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:25.604Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:26.011Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:26.011Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:26.012Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:26.012Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:30:47.899Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:35:16.244Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:40:30.066Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:41:26.400Z"}
+{"level":"info","message":"Socket connected: d67y9CoxlpZjThQeAAAD (user: 8edd289e-3a37-4196-ac1f-5841d96e5e91)","timestamp":"2026-03-30T04:41:31.245Z"}
+{"level":"info","message":"Socket d67y9CoxlpZjThQeAAAD joined match room: match:1b6b1857-6833-4d79-aad5-d66cb997f49d","timestamp":"2026-03-30T04:41:31.252Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:43:58.687Z"}
+{"level":"info","message":"Socket d67y9CoxlpZjThQeAAAD left match room: match:1b6b1857-6833-4d79-aad5-d66cb997f49d","timestamp":"2026-03-30T04:45:06.591Z"}
+{"level":"info","message":"Socket disconnected: d67y9CoxlpZjThQeAAAD","timestamp":"2026-03-30T04:45:06.595Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:45:21.799Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:47:01.661Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:49:23.343Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:49:23.343Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:49:23.347Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:49:23.348Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:49:23.349Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T04:49:23.350Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:29:18.307Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:29:31.770Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:30:00.782Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:30:48.098Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:31:05.837Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:31:17.820Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:31:56.539Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:32:09.392Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:32:25.412Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:32:38.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:33:34.531Z"}
+{"level":"error","message":"Expected ',' or '}' after property value in JSON at position 51 (line 3 column 25)","stack":"SyntaxError: Expected ',' or '}' after property value in JSON at position 51 (line 3 column 25)\n    at JSON.parse (<anonymous>)\n    at parse (/Users/midhunrajeevan/code/CriketManiac/backend/node_modules/body-parser/lib/types/json.js:92:19)\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/body-parser/lib/read.js:128:18\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (/Users/midhunrajeevan/code/CriketManiac/backend/node_modules/raw-body/index.js:238:16)\n    at done (/Users/midhunrajeevan/code/CriketManiac/backend/node_modules/raw-body/index.js:227:7)\n    at IncomingMessage.onEnd (/Users/midhunrajeevan/code/CriketManiac/backend/node_modules/raw-body/index.js:287:7)\n    at IncomingMessage.emit (node:events:519:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)","timestamp":"2026-03-30T05:33:47.020Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:34:02.414Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:34:42.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:35:10.930Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:35:36.308Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:36:17.808Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:38:07.028Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:39:47.790Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:40:05.514Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:40:44.571Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:43:41.833Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:44:00.460Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:17.364Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.051Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:45:46.330Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.332Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.332Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.333Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.334Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.335Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.336Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.337Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.337Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.337Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:46.338Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:45:46.339Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:45:56.182Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:45:56.184Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:56.187Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:45:56.193Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.184Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.185Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.186Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:46:39.188Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.189Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.189Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.190Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.192Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.196Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.196Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.197Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:46:39.197Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:46:39.199Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.018Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.240Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.241Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.242Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.243Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.244Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.245Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.246Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:07.247Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.185Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.186Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.187Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.187Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:47:39.188Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.189Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.191Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.191Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.194Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.195Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:47:39.196Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.187Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.188Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.189Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.189Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.190Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:48:39.191Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.195Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.198Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.198Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.201Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:48:39.202Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.187Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.188Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.189Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.191Z"}
+{"level":"error","message":"invalid input value for enum match_status: \"upcoming\"","stack":"error: invalid input value for enum match_status: \"upcoming\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findAll (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.model.js:50:18)\n    at async getAllMatches (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/matches/matches.controller.js:16:20)","timestamp":"2026-03-30T05:49:39.192Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.194Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.195Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.199Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.200Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.202Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:39.203Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.491Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.492Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.492Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.494Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.496Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.497Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.497Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.500Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.500Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:49:53.501Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.917Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.917Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.918Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.919Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.921Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.923Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.924Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.924Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:23.925Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.106Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.107Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.107Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.108Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.108Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.110Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.112Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.113Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:50:46.114Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.706Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.706Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.707Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.707Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.708Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.709Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.710Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.711Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:51:12.711Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.530Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.531Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.532Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.532Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.534Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.535Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.539Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.540Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:21.540Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:40.693Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:40.693Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:46.424Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:54.225Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:54.226Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:54.226Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:54.227Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:54.227Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:54.229Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:52:54.231Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:10.714Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:22.749Z"}
+{"level":"info","message":"Member 82c87689-61de-46bd-aeae-3e567a3b9c2b assigned as owner of team 14b163b4-48c2-4d35-b4f0-504fa304cc67 by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-30T05:53:22.764Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:22.779Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.619Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.619Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.620Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.621Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.622Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.623Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.625Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.625Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.627Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:40.628Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:54.931Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:53:54.931Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.909Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.909Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.909Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.911Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.912Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.913Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.915Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:00.916Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:15.669Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:15.670Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:15.670Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:15.671Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:23.876Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:23.877Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:23.877Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:23.880Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:23.881Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:23.882Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.077Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.077Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.079Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.081Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.081Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.083Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.084Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:54:36.086Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:26.616Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:26.617Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:26.617Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:28.742Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:55:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:56:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.750Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:57:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:58:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.753Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T05:59:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:00:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:01:28.755Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.750Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:02:28.753Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.742Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:03:28.753Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.742Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:04:28.750Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.742Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.742Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:05:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:06:28.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.750Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:07:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.749Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.750Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:08:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.742Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.742Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.743Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.746Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:09:28.748Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.744Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.745Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.747Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.750Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:28.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:35.602Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.921Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.922Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.922Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.923Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.924Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.927Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.929Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:10:50.929Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.183Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.184Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.185Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.187Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.189Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.191Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.192Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:11:05.192Z"}
+{"level":"info","message":"Socket connected: 0vizwCaiSulIXNULAAAG (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T06:11:17.342Z"}
+{"level":"info","message":"Socket 0vizwCaiSulIXNULAAAG joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T06:11:17.346Z"}
+{"level":"info","message":"Socket 0vizwCaiSulIXNULAAAG left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T06:13:20.012Z"}
+{"level":"info","message":"Socket disconnected: 0vizwCaiSulIXNULAAAG","timestamp":"2026-03-30T06:13:20.013Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.027Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.028Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.029Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.030Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.030Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.035Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.035Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.037Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.038Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:13:20.039Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:05.525Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:05.525Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.444Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.444Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.445Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.447Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.448Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.452Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.453Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:09.454Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:26.391Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:26.393Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.751Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.752Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.754Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.755Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.755Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.757Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.758Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T06:14:29.759Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T10:16:05.561Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T10:16:11.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T10:18:01.094Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T10:21:53.158Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T10:21:56.793Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T10:52:23.335Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.413Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.414Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.414Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.415Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.423Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.424Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.428Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.428Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.428Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:08:50.429Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:04.639Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:15.563Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:15.564Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:15.564Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:15.565Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:15.565Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:15.567Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:15.569Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.530Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.531Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.532Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.533Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.533Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.536Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.538Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.539Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.539Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:41.541Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.810Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.812Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.812Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.813Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.813Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.816Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.818Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.818Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.820Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:09:59.821Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:17:20.434Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:17:24.950Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:17:31.156Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:17:37.092Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:17:58.944Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:18:03.292Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-30T11:20:26.264Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:21:49.710Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:22:51.796Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.935Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.940Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.941Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.941Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.942Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.942Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.943Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.943Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.945Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:28.946Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:49.026Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:49.027Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:23:50.367Z"}
+{"level":"info","message":"Socket connected: NDwHVbKuFipG51gaAAAC (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T11:24:09.901Z"}
+{"level":"info","message":"Socket NDwHVbKuFipG51gaAAAC joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:24:09.910Z"}
+{"level":"info","message":"Socket NDwHVbKuFipG51gaAAAC left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:24:23.414Z"}
+{"level":"info","message":"Socket disconnected: NDwHVbKuFipG51gaAAAC","timestamp":"2026-03-30T11:24:23.417Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:23.428Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:23.430Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:23.431Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:23.432Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.535Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.536Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.536Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.537Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.540Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.540Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.542Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.543Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.544Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:42.544Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.894Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.894Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.898Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:24:56.899Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.925Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.926Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.926Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.929Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.929Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.930Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.930Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.931Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:25:56.932Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.924Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.925Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.925Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.926Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.926Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.928Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.928Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.931Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:26:56.931Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.927Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.928Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.928Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.929Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.929Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.931Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.932Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.933Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:27:56.934Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.543Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.544Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.544Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.544Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.545Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.548Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.551Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.553Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.553Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:19.554Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.389Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.389Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.390Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.390Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.391Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.393Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.394Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.396Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.397Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:28:45.398Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:29:03.514Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:29:03.514Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:29:06.347Z"}
+{"level":"info","message":"Socket connected: j66Jry2o1WilcwIJAAAF (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T11:29:38.339Z"}
+{"level":"info","message":"Socket j66Jry2o1WilcwIJAAAF joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:29:38.343Z"}
+{"level":"info","message":"Socket j66Jry2o1WilcwIJAAAF left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:29:44.962Z"}
+{"level":"info","message":"Socket disconnected: j66Jry2o1WilcwIJAAAF","timestamp":"2026-03-30T11:29:44.963Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:29:44.976Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:29:44.976Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:11.309Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:11.310Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:22.477Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.331Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.331Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.332Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.332Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.333Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.338Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.339Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.339Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.340Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:30:40.341Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:31:27.763Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:31:27.763Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:31:31.894Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:31:42.525Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:31:42.526Z"}
+{"level":"info","message":"Socket connected: AvupNHNdl-rz6jXrAAAI (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T11:31:54.568Z"}
+{"level":"info","message":"Socket AvupNHNdl-rz6jXrAAAI joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:31:54.573Z"}
+{"level":"info","message":"Socket AvupNHNdl-rz6jXrAAAI left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:32:06.293Z"}
+{"level":"info","message":"Socket disconnected: AvupNHNdl-rz6jXrAAAI","timestamp":"2026-03-30T11:32:06.294Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:32:06.305Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:32:06.305Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:32:06.306Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:32:06.307Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:32:16.719Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:32:16.720Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:32:33.466Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:51:58.695Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:52:09.245Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T11:52:13.426Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:55:52.431Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:55:52.432Z"}
+{"level":"info","message":"Socket connected: _pOSiuBPN5fKIqP1AAAC (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T11:55:55.004Z"}
+{"level":"info","message":"Socket _pOSiuBPN5fKIqP1AAAC joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:55:55.017Z"}
+{"level":"info","message":"Socket _pOSiuBPN5fKIqP1AAAC left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T11:57:55.341Z"}
+{"level":"info","message":"Socket disconnected: _pOSiuBPN5fKIqP1AAAC","timestamp":"2026-03-30T11:57:55.343Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:57:55.357Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:57:55.358Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T11:58:00.257Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:10:51.406Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:10:51.408Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:10:53.115Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:11:48.518Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:11:48.519Z"}
+{"level":"info","message":"Socket connected: UN7DZBl-ynga-_ckAAAF (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T12:11:50.290Z"}
+{"level":"info","message":"Socket UN7DZBl-ynga-_ckAAAF joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:11:50.295Z"}
+{"level":"info","message":"Socket UN7DZBl-ynga-_ckAAAF left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:11:59.895Z"}
+{"level":"info","message":"Socket disconnected: UN7DZBl-ynga-_ckAAAF","timestamp":"2026-03-30T12:11:59.895Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:11:59.909Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:12:14.315Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:12:14.316Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:12:55.379Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:12:59.014Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:14:13.264Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:14:13.265Z"}
+{"level":"info","message":"Socket connected: xwkONBpYR2nS4bNaAAAI (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T12:14:15.086Z"}
+{"level":"info","message":"Socket xwkONBpYR2nS4bNaAAAI joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:14:15.090Z"}
+{"level":"info","message":"Socket xwkONBpYR2nS4bNaAAAI left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:15:57.081Z"}
+{"level":"info","message":"Socket disconnected: xwkONBpYR2nS4bNaAAAI","timestamp":"2026-03-30T12:15:57.081Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:15:57.092Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:15:57.093Z"}
+{"level":"info","message":"Socket connected: CT_EG3QlwT9FpSJRAAAL (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T12:16:02.615Z"}
+{"level":"info","message":"Socket CT_EG3QlwT9FpSJRAAAL joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:16:02.619Z"}
+{"level":"info","message":"Socket CT_EG3QlwT9FpSJRAAAL left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:35:41.993Z"}
+{"level":"info","message":"Socket disconnected: CT_EG3QlwT9FpSJRAAAL","timestamp":"2026-03-30T12:35:41.994Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:35:42.006Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:35:42.007Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.168Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.169Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.170Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.170Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.172Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.172Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.175Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.177Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.178Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:48:21.178Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.168Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.169Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.169Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.170Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.172Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.175Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.175Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.176Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:21.177Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:42.849Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:49:42.850Z"}
+{"level":"info","message":"Socket connected: yKvbpWcsSyPGQKbkAAAO (user: d1e7ddef-446a-4f57-9cf4-6377e654931e)","timestamp":"2026-03-30T12:50:00.534Z"}
+{"level":"info","message":"Socket yKvbpWcsSyPGQKbkAAAO joined auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:50:00.537Z"}
+{"level":"info","message":"Socket yKvbpWcsSyPGQKbkAAAO left auction room: auction:1918f422-6e8a-410e-a5b8-1bcaa28c7212","timestamp":"2026-03-30T12:50:19.969Z"}
+{"level":"info","message":"Socket disconnected: yKvbpWcsSyPGQKbkAAAO","timestamp":"2026-03-30T12:50:19.970Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:50:19.981Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:50:19.984Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:50:19.985Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:50:19.986Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:50:38.570Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:50:48.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.894Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.895Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.899Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.899Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:51:08.900Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:52:08.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.895Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:53:08.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.893Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:54:08.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.893Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:55:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.893Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:56:08.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.891Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.893Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.899Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:57:08.899Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.888Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.894Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.895Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:58:08.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.890Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.892Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.893Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.893Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.898Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:08.900Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:57.265Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T12:59:57.265Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:05.838Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:05.839Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:16.655Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:19.366Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:19.366Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:19.367Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:19.369Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:19.369Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:19.371Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:00:19.372Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.364Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.365Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.366Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.366Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.367Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.369Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.371Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.371Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:01:19.371Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.365Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.365Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.366Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.367Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.368Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.371Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.373Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.373Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:19.375Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:58.904Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T13:02:58.904Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:23:22.889Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:25:18.485Z"}
+{"level":"info","message":"OTP for 9999999999: 791460","timestamp":"2026-03-30T15:25:26.179Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:26:08.483Z"}
+{"level":"info","message":"OTP for 9999999999: 646199","timestamp":"2026-03-30T15:26:18.637Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:27:25.660Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:27:51.602Z"}
+{"level":"info","message":"OTP for 9999999999: 965073","timestamp":"2026-03-30T15:27:51.606Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:29:08.916Z"}
+{"level":"info","message":"OTP for 9876543210: 989430","timestamp":"2026-03-30T15:29:08.922Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:30:29.694Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:30:29.696Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"profile\"","stack":"error: invalid input syntax for type uuid: \"profile\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.model.js:46:18)\n    at async Object.getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.service.js:72:18)\n    at async getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.controller.js:74:20)","timestamp":"2026-03-30T15:30:29.697Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:30:29.699Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:30:29.699Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:30:29.699Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:30:29.700Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:00.388Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"profile\"","stack":"error: invalid input syntax for type uuid: \"profile\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.model.js:46:18)\n    at async Object.getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.service.js:72:18)\n    at async getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.controller.js:74:20)","timestamp":"2026-03-30T15:31:00.391Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:00.394Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:00.395Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:00.397Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:00.397Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:00.397Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:20.480Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:20.480Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:20.481Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:20.482Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"profile\"","stack":"error: invalid input syntax for type uuid: \"profile\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.model.js:46:18)\n    at async Object.getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.service.js:72:18)\n    at async getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.controller.js:74:20)","timestamp":"2026-03-30T15:31:20.482Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:20.484Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:31:20.484Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-30T15:33:12.559Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:33:34.895Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:33:34.896Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:33:34.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:33:34.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:33:34.897Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:33:34.898Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"profile\"","stack":"error: invalid input syntax for type uuid: \"profile\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.model.js:46:18)\n    at async Object.getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.service.js:72:18)\n    at async getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.controller.js:74:20)","timestamp":"2026-03-30T15:33:34.899Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:12.603Z"}
+{"level":"error","message":"invalid input syntax for type uuid: \"profile\"","stack":"error: invalid input syntax for type uuid: \"profile\"\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.findById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.model.js:46:18)\n    at async Object.getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.service.js:72:18)\n    at async getMemberById (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/members/members.controller.js:74:20)","timestamp":"2026-03-30T15:34:12.606Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:12.611Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:12.614Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:12.615Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:12.615Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:12.619Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:15.071Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:15.072Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:15.072Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:15.073Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:15.075Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:34:27.993Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:52:32.610Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-30T15:52:51.822Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:08:02.762Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:08:59.061Z"}
+{"level":"info","message":"OTP for 9888888888: 380503","timestamp":"2026-03-31T06:08:59.070Z"}
+{"level":"info","message":"OTP for 8553379634: 219177","timestamp":"2026-03-31T06:09:07.974Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:09:22.522Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:10:19.416Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:10:30.728Z"}
+{"level":"info","message":"Auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212 fee config saved by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91","timestamp":"2026-03-31T06:10:38.720Z"}
+{"level":"info","message":"Discount set for member 1b728003-5338-438d-8ceb-ecc2edba578a in auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212: fee=50","timestamp":"2026-03-31T06:10:48.543Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:11:11.612Z"}
+{"level":"info","message":"Auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212 fee config saved by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91","timestamp":"2026-03-31T06:11:11.616Z"}
+{"level":"error","message":"column \"updated_at\" of relation \"auctions\" does not exist","stack":"error: column \"updated_at\" of relation \"auctions\" does not exist\n    at /Users/midhunrajeevan/code/CriketManiac/backend/node_modules/pg-pool/index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async Object.openEnrollment (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/bidding/bidding.service.js:392:3)\n    at async openEnrollment (/Users/midhunrajeevan/code/CriketManiac/backend/src/modules/bidding/bidding.controller.js:209:20)","timestamp":"2026-03-31T06:11:11.617Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:11:11.638Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:11:21.684Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:11:25.219Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:11:53.023Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:12:02.195Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:12:45.477Z"}
+{"level":"info","message":"Auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212 fee config saved by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91","timestamp":"2026-03-31T06:12:45.483Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:13:34.255Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:14:38.401Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:14:56.998Z"}
+{"level":"warn","message":"Razorpay keys not configured — running in mock mode","timestamp":"2026-03-31T06:15:20.469Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:16:10.083Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:16:41.236Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:16:45.099Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:16:52.526Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:17:06.042Z"}
+{"level":"info","message":"Member 1b728003-5338-438d-8ceb-ecc2edba578a enrolled in auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212 — fee: 50","timestamp":"2026-03-31T06:17:06.175Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:17:46.504Z"}
+{"level":"info","message":"Guest player registered: Rohit Sharma (9111111111) — pending admin approval","timestamp":"2026-03-31T06:17:46.508Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:18:05.299Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:18:21.433Z"}
+{"level":"info","message":"Auction 1918f422-6e8a-410e-a5b8-1bcaa28c7212 completed by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91","timestamp":"2026-03-31T06:18:21.441Z"}
+{"level":"info","message":"Auction a0fc63fb-1085-4609-9a81-a13bb7018503 created by admin 8edd289e-3a37-4196-ac1f-5841d96e5e91 — 1 owners auto-added","timestamp":"2026-03-31T06:18:21.463Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.295Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.296Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:23:20.298Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:24:19.285Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:24:19.286Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:29:21.850Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:29:21.851Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:30:23.766Z"}
+{"level":"info","message":"Auction a0fc63fb-1085-4609-9a81-a13bb7018503 fee config saved by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-31T06:30:23.772Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:30:45.081Z"}
+{"level":"info","message":"Auction a0fc63fb-1085-4609-9a81-a13bb7018503 fee config saved by admin d1e7ddef-446a-4f57-9cf4-6377e654931e","timestamp":"2026-03-31T06:30:45.087Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:30:45.104Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-03-31T06:30:45.105Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:36:42.356Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:42:30.945Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-03-31T06:50:06.666Z"}
+{"level":"info","message":"Razorpay initialized","timestamp":"2026-04-01T00:16:24.471Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-04-01T00:26:33.678Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-04-01T00:29:46.350Z"}
+{"level":"info","message":"PostgreSQL connected","timestamp":"2026-04-01T00:30:00.366Z"}

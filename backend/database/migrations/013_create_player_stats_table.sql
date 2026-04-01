@@ -1,0 +1,22 @@
+CREATE TABLE player_match_stats (
+  id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+  match_id UUID REFERENCES matches(id) ON DELETE CASCADE,
+  member_id UUID REFERENCES members(id) ON DELETE CASCADE,
+  team_id UUID REFERENCES teams(id),
+  runs_scored INTEGER DEFAULT 0,
+  balls_faced INTEGER DEFAULT 0,
+  fours INTEGER DEFAULT 0,
+  sixes INTEGER DEFAULT 0,
+  is_out BOOLEAN DEFAULT FALSE,
+  dismissal_type VARCHAR(50),
+  overs_bowled DECIMAL(4,1) DEFAULT 0,
+  runs_conceded INTEGER DEFAULT 0,
+  wickets_taken INTEGER DEFAULT 0,
+  wides INTEGER DEFAULT 0,
+  no_balls INTEGER DEFAULT 0,
+  catches INTEGER DEFAULT 0,
+  run_outs INTEGER DEFAULT 0,
+  stumpings INTEGER DEFAULT 0,
+  created_at TIMESTAMP DEFAULT NOW(),
+  UNIQUE(match_id, member_id)
+);

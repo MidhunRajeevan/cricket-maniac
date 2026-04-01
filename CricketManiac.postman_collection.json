@@ -1,0 +1,1086 @@
+{
+  "info": {
+    "name": "Cricket Maniac API",
+    "description": "Complete API collection for Cricket Maniac backend. Set {{baseUrl}} to http://localhost:3000 and use the Login request to auto-set {{token}}.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000", "type": "string" },
+    { "key": "token", "value": "", "type": "string" },
+    { "key": "refreshToken", "value": "", "type": "string" },
+    { "key": "memberId", "value": "", "type": "string" },
+    { "key": "matchId", "value": "", "type": "string" },
+    { "key": "teamId", "value": "", "type": "string" },
+    { "key": "auctionId", "value": "", "type": "string" },
+    { "key": "dueId", "value": "", "type": "string" },
+    { "key": "causeId", "value": "", "type": "string" },
+    { "key": "eventId", "value": "", "type": "string" },
+    { "key": "tournamentId", "value": "", "type": "string" }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Send OTP",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/v1/auth/send-otp",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"9876543210\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Verify OTP",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/v1/auth/verify-otp",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"9876543210\",\n  \"otp\": \"123456\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/v1/auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Test Player\",\n  \"phone\": \"9876543210\",\n  \"password\": \"Test@1234\",\n  \"address\": \"Mumbai, Maharashtra\",\n  \"cricket_position\": \"batter\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Login (Admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json().data;",
+                  "  pm.collectionVariables.set('token', data.accessToken);",
+                  "  pm.collectionVariables.set('refreshToken', data.refreshToken);",
+                  "  pm.collectionVariables.set('memberId', data.member.id);",
+                  "  console.log('Token saved. Role:', data.member.role);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/v1/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"9888888888\",\n  \"password\": \"Test@1234\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Login (Member - Neel)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json().data;",
+                  "  pm.collectionVariables.set('token', data.accessToken);",
+                  "  pm.collectionVariables.set('refreshToken', data.refreshToken);",
+                  "  pm.collectionVariables.set('memberId', data.member.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/v1/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"8553379634\",\n  \"password\": \"Test@1234\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Refresh Token",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/v1/auth/refresh",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{token}}" }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/logout",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Members",
+      "item": [
+        {
+          "name": "Get All Members (admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/members?status=active&limit=20&page=1",
+              "query": [
+                { "key": "status", "value": "active" },
+                { "key": "limit", "value": "20" },
+                { "key": "page", "value": "1" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Pending Members (admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/members/pending"
+          }
+        },
+        {
+          "name": "Approve Member (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/members/{{memberId}}/approve"
+          }
+        },
+        {
+          "name": "Reject Member (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/members/{{memberId}}/reject"
+          }
+        },
+        {
+          "name": "Get My Profile",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/members/profile"
+          }
+        },
+        {
+          "name": "Update My Profile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/members/profile",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Midhun Rajeevan\",\n  \"address\": \"Bangalore, Karnataka\",\n  \"cricket_position\": \"batter\",\n  \"jersey_number\": 10\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Member Stats",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/matches/member/{{memberId}}/stats"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Teams",
+      "item": [
+        {
+          "name": "Get All Teams",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/teams"
+          }
+        },
+        {
+          "name": "Get Team by ID",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/teams/{{teamId}}"
+          }
+        },
+        {
+          "name": "Get Team Squad",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/teams/{{teamId}}/squad?season=2025-26",
+              "query": [{ "key": "season", "value": "2025-26" }]
+            }
+          }
+        },
+        {
+          "name": "Update Team (admin)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/teams/{{teamId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Team Alpha\",\n  \"color\": \"#E53935\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Assign Team Owner (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/teams/{{teamId}}/assign-owner",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"member_id\": \"{{memberId}}\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Matches",
+      "item": [
+        {
+          "name": "Get Upcoming Matches (public)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/matches/upcoming?limit=5",
+              "query": [{ "key": "limit", "value": "5" }]
+            }
+          }
+        },
+        {
+          "name": "Get Recent Matches (public)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/matches/recent?limit=5",
+              "query": [{ "key": "limit", "value": "5" }]
+            }
+          }
+        },
+        {
+          "name": "Get All Matches",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/matches?status=scheduled&limit=20",
+              "query": [
+                { "key": "status", "value": "scheduled" },
+                { "key": "limit", "value": "20" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Match by ID",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}"
+          }
+        },
+        {
+          "name": "Get Match Summary",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}/summary"
+          }
+        },
+        {
+          "name": "Create Match (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "  pm.collectionVariables.set('matchId', pm.response.json().data.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/matches",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Alpha vs Beta - Week 1\",\n  \"match_type\": \"internal\",\n  \"format\": \"T20\",\n  \"venue\": \"DY Patil Stadium\",\n  \"scheduled_at\": \"2026-04-10T10:00:00Z\",\n  \"team_a_id\": \"{{teamId}}\",\n  \"team_b_id\": \"{{teamId}}\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Mark Availability",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}/availability",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"is_available\": true,\n  \"reason\": \"\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Available Members (admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}/available-members"
+          }
+        },
+        {
+          "name": "Start Match (admin) — set toss",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}/start",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"toss_winner_id\": \"{{teamId}}\",\n  \"toss_decision\": \"bat\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Update Score (admin)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}/score",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"team_id\": \"{{teamId}}\",\n  \"runs\": 85,\n  \"wickets\": 3,\n  \"overs\": \"10.4\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Record Result (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}/result",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"winner_team_id\": \"{{teamId}}\",\n  \"is_draw\": false,\n  \"man_of_the_match_id\": \"{{memberId}}\",\n  \"team_a_runs\": 145,\n  \"team_a_wickets\": 6,\n  \"team_a_overs\": \"20.0\",\n  \"team_b_runs\": 138,\n  \"team_b_wickets\": 9,\n  \"team_b_overs\": \"20.0\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Record Player Stats (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/matches/{{matchId}}/stats",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"stats\": [\n    {\n      \"member_id\": \"{{memberId}}\",\n      \"runs\": 45,\n      \"balls_faced\": 32,\n      \"fours\": 4,\n      \"sixes\": 2,\n      \"wickets\": 1,\n      \"overs_bowled\": 3,\n      \"runs_conceded\": 22\n    }\n  ]\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bidding / Auction",
+      "item": [
+        {
+          "name": "Get Active Auction",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/active"
+          }
+        },
+        {
+          "name": "Get Auction by ID",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/status"
+          }
+        },
+        {
+          "name": "Get Auction Bid History",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/history"
+          }
+        },
+        {
+          "name": "Create Auction (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "  pm.collectionVariables.set('auctionId', pm.response.json().data.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/create",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"season\": \"2025-26\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Start Auction (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/start"
+          }
+        },
+        {
+          "name": "Next Player (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/next"
+          }
+        },
+        {
+          "name": "Sell Player (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/sell"
+          }
+        },
+        {
+          "name": "Mark Player Unsold (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/unsold"
+          }
+        },
+        {
+          "name": "Complete Auction (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/complete"
+          }
+        },
+        {
+          "name": "Place Bid (owner)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/bidding/auction/{{auctionId}}/bid",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"player_id\": \"{{memberId}}\",\n  \"amount\": 150\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Payments",
+      "item": [
+        {
+          "name": "Get My Dues",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/payments/dues"
+          }
+        },
+        {
+          "name": "Pay Due",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json().data;",
+                  "  if (data.order_id) pm.collectionVariables.set('razorpayOrderId', data.order_id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/payments/dues/{{dueId}}/pay"
+          }
+        },
+        {
+          "name": "Verify Payment",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/payments/verify",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"razorpay_order_id\": \"mock_order_abc123\",\n  \"razorpay_payment_id\": \"pay_test123\",\n  \"razorpay_signature\": \"mock_signature\",\n  \"due_id\": \"{{dueId}}\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Payment History",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/payments/history"
+          }
+        },
+        {
+          "name": "Create Bulk Dues (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/payments/dues/create-bulk",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"amount\": 500,\n  \"description\": \"April 2026 Monthly Due\",\n  \"due_date\": \"2026-04-30\",\n  \"month\": \"2026-04\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Get All Dues (admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/payments/dues/all"
+          }
+        },
+        {
+          "name": "Waive Due (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/payments/dues/{{dueId}}/waive",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"reason\": \"Hardship waiver\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Payment Report (admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/payments/report"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Charity",
+      "item": [
+        {
+          "name": "Get All Causes",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/charity?status=active",
+              "query": [{ "key": "status", "value": "active" }]
+            }
+          }
+        },
+        {
+          "name": "Get Cause by ID",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/charity/{{causeId}}"
+          }
+        },
+        {
+          "name": "Get Cause Summary",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/charity/{{causeId}}/summary"
+          }
+        },
+        {
+          "name": "Get My Contribution History",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/charity/member/history"
+          }
+        },
+        {
+          "name": "Contribute to Cause",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/charity/{{causeId}}/contribute",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"amount\": 500,\n  \"note\": \"Happy to contribute!\",\n  \"is_anonymous\": false\n}"
+            }
+          }
+        },
+        {
+          "name": "Confirm Contribution",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/charity/{{causeId}}/confirm",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"razorpay_order_id\": \"mock_order_abc123\",\n  \"razorpay_payment_id\": \"pay_test123\",\n  \"razorpay_signature\": \"mock_signature\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Create Cause (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "  pm.collectionVariables.set('causeId', pm.response.json().data.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/charity",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Flood Relief Fund\",\n  \"description\": \"Help flood victims in Kerala\",\n  \"target_amount\": 50000,\n  \"end_date\": \"2026-06-30\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Update Cause (admin)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/charity/{{causeId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Flood Relief Fund 2026\",\n  \"target_amount\": 75000\n}"
+            }
+          }
+        },
+        {
+          "name": "Complete Cause (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/charity/{{causeId}}/complete"
+          }
+        },
+        {
+          "name": "Get Charity Stats (admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/charity/stats"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Events",
+      "item": [
+        {
+          "name": "Get Upcoming Events (public)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/events/upcoming?limit=5",
+              "query": [{ "key": "limit", "value": "5" }]
+            }
+          }
+        },
+        {
+          "name": "Get All Events",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/events?limit=20",
+              "query": [{ "key": "limit", "value": "20" }]
+            }
+          }
+        },
+        {
+          "name": "Get Event by ID",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/events/{{eventId}}"
+          }
+        },
+        {
+          "name": "RSVP to Event",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/events/{{eventId}}/rsvp",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"going\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Create Event (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "  pm.collectionVariables.set('eventId', pm.response.json().data.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/events",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Club Annual Dinner 2026\",\n  \"description\": \"Annual get-together for all members\",\n  \"venue\": \"The Grand Hotel, Bangalore\",\n  \"scheduled_at\": \"2026-05-15T19:00:00Z\",\n  \"max_capacity\": 60\n}"
+            }
+          }
+        },
+        {
+          "name": "Update Event (admin)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/events/{{eventId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Club Annual Dinner 2026 - Updated\",\n  \"max_capacity\": 80\n}"
+            }
+          }
+        },
+        {
+          "name": "Check-in Member (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/events/{{eventId}}/checkin",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"member_id\": \"{{memberId}}\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Event Attendance (admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/events/{{eventId}}/attendance"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tournaments",
+      "item": [
+        {
+          "name": "Get All Tournaments (public)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/tournaments"
+          }
+        },
+        {
+          "name": "Get Tournament by ID (public)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}"
+          }
+        },
+        {
+          "name": "Get Tournament Summary (public)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/summary"
+          }
+        },
+        {
+          "name": "Get Tournament Sponsors (public)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/sponsors"
+          }
+        },
+        {
+          "name": "Register External Team (public)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"team_name\": \"Challengers CC\",\n  \"contact_name\": \"Ravi Kumar\",\n  \"contact_phone\": \"9123456789\",\n  \"contact_email\": \"ravi@challengers.com\",\n  \"player_count\": 15\n}"
+            }
+          }
+        },
+        {
+          "name": "Create Tournament (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "  pm.collectionVariables.set('tournamentId', pm.response.json().data.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/tournaments",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Summer T20 Cup 2026\",\n  \"description\": \"Annual summer tournament\",\n  \"format\": \"T20\",\n  \"start_date\": \"2026-05-01\",\n  \"end_date\": \"2026-05-31\",\n  \"venue\": \"DY Patil Stadium\",\n  \"max_teams\": 8,\n  \"registration_fee\": 2000\n}"
+            }
+          }
+        },
+        {
+          "name": "Publish Tournament (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/publish"
+          }
+        },
+        {
+          "name": "Approve Team Registration (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/teams/{{teamId}}/approve"
+          }
+        },
+        {
+          "name": "Reject Team Registration (admin)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/teams/{{teamId}}/reject"
+          }
+        },
+        {
+          "name": "Generate Fixtures (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/fixtures/generate",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"format\": \"round_robin\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Add Sponsor (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/v1/tournaments/{{tournamentId}}/sponsors",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"SportsGear India\",\n  \"amount\": 10000,\n  \"tier\": \"gold\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reports (Admin)",
+      "item": [
+        {
+          "name": "Admin Dashboard Report",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/reports/dashboard"
+          }
+        },
+        {
+          "name": "Members Report",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/reports/members"
+          }
+        },
+        {
+          "name": "Financial Report",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/reports/financial"
+          }
+        },
+        {
+          "name": "Matches Report",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/reports/matches"
+          }
+        },
+        {
+          "name": "Charity Report",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/api/v1/reports/charity"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/health"
+          }
+        }
+      ]
+    }
+  ]
+}
